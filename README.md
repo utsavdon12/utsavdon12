@@ -1,16 +1,46 @@
 ## Hi there 👋
+Aspiring Developer | Linux Enthusiast | Python Learner
 
-<!--
-**utsavdon12/utsavdon12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy exploring technology, experimenting with Linux, and building things through code.
 
-Here are some ideas to get you started:
+Currently learning, breaking things, fixing them, and getting better every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+
+Languages: Python
+
+OS: Arch Linux
+
+Editor: VSCodium
+
+Interests: Linux, Open Source, Programming, System Customization
+
+🌱 Currently Learning
+
+Python programming
+
+Data structures and problem solving
+
+Linux and system administration
+
+Exploring open-source development
+
+🎯 Goals
+
+Build meaningful projects.
+
+Contribute to open-source software.
+
+Improve my programming skills.
+
+Create something worth sharing.
+
+📊 A Little About Me
+
+🐧 Linux is my playground.
+
+💻 I love minimal setups and customization.
+
+🔍 Always curious about how things work.
+
+🚀 Learning something new every day
